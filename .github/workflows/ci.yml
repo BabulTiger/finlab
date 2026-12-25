@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node-version: [18, 20, 22, 24]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+      - name: Engine self-test (185 assertions, offline)
+        run: node scripts/selftest.js
+      - name: Unit tests (node:test)
+        run: node --test
+      - name: CLI smoke
+        run: |
+          node bin/finlab.js --version
+          node bin/finlab.js list --json | head -c 200
+          node bin/finlab.js sip '{"monthly":10000,"rate":12,"years":10}' --compact
+      - name: Benchmark (smoke, 30 ms per case)
+        run: node bench/bench.js 30
