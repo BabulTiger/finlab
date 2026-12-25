@@ -2,7 +2,7 @@
 
 **Zero-dependency finance engine + keyless live research data — one CLI, one library.**
 
-[![CI](https://img.shields.io/badge/CI-node%2018%20%7C%2020%20%7C%2022%20%7C%2024-brightgreen)](.github/workflows/ci.yml)
+[![CI](https://github.com/BabulTiger/finlab/actions/workflows/ci.yml/badge.svg)](https://github.com/BabulTiger/finlab/actions/workflows/ci.yml)
 [![dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)](package.json)
 [![tests](https://img.shields.io/badge/selftest-185%2F185%20pass-brightgreen)](scripts/selftest.js)
 [![node](https://img.shields.io/badge/node-%3E%3D18-blue)](package.json)
