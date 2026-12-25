@@ -1,0 +1,185 @@
+{
+ "collected": "2026-12-25",
+ "fetcher": "WebHarvest v2.3.0 (resumable, half-open breaker)",
+ "ok": 3379,
+ "total": 3414,
+ "words": 16674997,
+ "bytes": 402448806,
+ "jobs": 23,
+ "hosts": 33,
+ "host_list": [
+  "api.crossref.org",
+  "data.oecd.org",
+  "data.sec.gov",
+  "datahelpdesk.worldbank.org",
+  "dbpedia.org",
+  "docs.openalex.org",
+  "ec.europa.eu",
+  "en.wikipedia.org",
+  "exceljet.net",
+  "fred.stlouisfed.org",
+  "github.com",
+  "numpy.org",
+  "prosperity.investopedia.com",
+  "www.amfiindia.com",
+  "www.bankrate.com",
+  "www.bis.org",
+  "www.bls.gov",
+  "www.bseindia.com",
+  "www.epfindia.gov.in",
+  "www.federalreserve.gov",
+  "www.imf.org",
+  "www.incometaxindia.gov.in",
+  "www.investor.gov",
+  "www.mospi.gov.in",
+  "www.nerdwallet.com",
+  "www.npsindia.gov.in",
+  "www.nseindia.com",
+  "www.nsiindia.gov.in",
+  "www.pib.gov.in",
+  "www.rbi.org.in",
+  "www.sebi.gov.in",
+  "www.sec.gov",
+  "www.treasurydirect.gov"
+ ],
+ "per_job": [
+  {
+   "job": "u1-p1",
+   "ok": 149,
+   "total": 150,
+   "words": 779938
+  },
+  {
+   "job": "u10-p1",
+   "ok": 149,
+   "total": 150,
+   "words": 466496
+  },
+  {
+   "job": "u11-p1",
+   "ok": 150,
+   "total": 150,
+   "words": 598752
+  },
+  {
+   "job": "u12-p1",
+   "ok": 149,
+   "total": 150,
+   "words": 357133
+  },
+  {
+   "job": "u13-p1",
+   "ok": 149,
+   "total": 150,
+   "words": 413593
+  },
+  {
+   "job": "u14-p1",
+   "ok": 147,
+   "total": 150,
+   "words": 805672
+  },
+  {
+   "job": "u15-p1",
+   "ok": 149,
+   "total": 150,
+   "words": 497828
+  },
+  {
+   "job": "u16-p1",
+   "ok": 150,
+   "total": 150,
+   "words": 673719
+  },
+  {
+   "job": "u17-p1",
+   "ok": 150,
+   "total": 150,
+   "words": 606902
+  },
+  {
+   "job": "u18-p1",
+   "ok": 148,
+   "total": 150,
+   "words": 568926
+  },
+  {
+   "job": "u19-p1",
+   "ok": 150,
+   "total": 150,
+   "words": 462308
+  },
+  {
+   "job": "u2-p1",
+   "ok": 150,
+   "total": 150,
+   "words": 941178
+  },
+  {
+   "job": "u20-p1",
+   "ok": 149,
+   "total": 150,
+   "words": 833838
+  },
+  {
+   "job": "u21-p1",
+   "ok": 147,
+   "total": 150,
+   "words": 546343
+  },
+  {
+   "job": "u22-p1",
+   "ok": 150,
+   "total": 150,
+   "words": 445538
+  },
+  {
+   "job": "u23-p1",
+   "ok": 96,
+   "total": 114,
+   "words": 975192
+  },
+  {
+   "job": "u3-p1",
+   "ok": 150,
+   "total": 150,
+   "words": 479752
+  },
+  {
+   "job": "u4-p1",
+   "ok": 150,
+   "total": 150,
+   "words": 1291028
+  },
+  {
+   "job": "u5-p1",
+   "ok": 150,
+   "total": 150,
+   "words": 870624
+  },
+  {
+   "job": "u6-p1",
+   "ok": 148,
+   "total": 150,
+   "words": 1155535
+  },
+  {
+   "job": "u7-p1",
+   "ok": 150,
+   "total": 150,
+   "words": 553274
+  },
+  {
+   "job": "u8-p1",
+   "ok": 149,
+   "total": 150,
+   "words": 1261725
+  },
+  {
+   "job": "u9-p1",
+   "ok": 150,
+   "total": 150,
+   "words": 1089703
+  }
+ ]
+}

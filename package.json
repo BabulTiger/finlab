@@ -1,0 +1,45 @@
+{
+  "name": "finlab",
+  "version": "1.0.0",
+  "description": "The zero-dependency finance engine: 56 deterministic calculators (personal finance, loans, India tax FY 2026-27, valuation, bonds, options, portfolio stats, rent-vs-buy) + keyless live research data (SEC EDGAR, World Bank, FRED, ECB FX, CoinGecko, Crossref, arXiv, GLEIF). CLI + library.",
+  "keywords": [
+    "finance", "calculators", "sip", "emi", "income-tax-india", "valuation", "dcf", "black-scholes",
+    "bond-duration", "wacc", "capm", "xirr", "npv", "irr", "var", "retirement", "fire", "rent-vs-buy",
+    "sec-edgar", "world-bank", "fred", "portfolio", "cli", "zero-dependency"
+  ],
+  "homepage": "https://github.com/babultiger/finlab#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/babultiger/finlab.git"
+  },
+  "bugs": {
+    "url": "https://github.com/babultiger/finlab/issues"
+  },
+  "author": "babultiger",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "bin": {
+    "finlab": "bin/finlab.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "docs",
+    "examples",
+    "scripts",
+    "bench",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node scripts/selftest.js && node --test",
+    "selftest": "node scripts/selftest.js",
+    "bench": "node bench/bench.js",
+    "demo": "node examples/basic.js"
+  }
+}
